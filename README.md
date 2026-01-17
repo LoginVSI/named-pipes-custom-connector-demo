@@ -38,6 +38,8 @@ Download the Launcher zip from your Login Enterprise appliance and extract it. I
 
 Only the `.dll` is required for this demo script.
 
+- **Downloading and Installing the Windows Launcher**: https://docs.loginvsi.com/login-enterprise/6.4/configuring-the-windows-launcher#id-(6.4)ConfiguringtheWindowsLauncher-downloading-and-installing-the-windows-launcherDownloadingandInstallingtheWindowsLauncher
+
 ---
 
 ## Folder layout options (you choose)
@@ -124,8 +126,6 @@ What you should see:
 ---
 
 ## Screenshots
-
-Place images in `docs/screenshots/` and reference them in Markdown like this:
 
 ### Happy path
 ![Happy path connection command line](docs/screenshots/happyPathCCL.png)
